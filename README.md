@@ -8,3 +8,7 @@ sites = [taaghche, ostadkar, vendar, trob, mart, miare, divar, snapp, tapsi, tap
 
 
 will update ...
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
